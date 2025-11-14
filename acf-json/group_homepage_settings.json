@@ -1,0 +1,318 @@
+{
+    "key": "group_homepage_settings",
+    "title": "Homepage Settings",
+    "fields": [
+        {
+            "key": "field_hero_banner_image_homepage",
+            "label": "Hero Banner Image",
+            "name": "hero_banner_image",
+            "aria-label": "",
+            "type": "image",
+            "instructions": "Upload hero banner image for homepage. Falls back to Theme Settings if empty.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "array",
+            "preview_size": "large",
+            "library": "all",
+            "min_width": "",
+            "min_height": "",
+            "min_size": "",
+            "max_width": "",
+            "max_height": "",
+            "max_size": "",
+            "mime_types": ""
+        },
+        {
+            "key": "field_welcome_title_homepage",
+            "label": "Welcome Title",
+            "name": "welcome_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Welcome section title for homepage. Falls back to Theme Settings if empty.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "Welcome to Singel 404",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_welcome_content_homepage",
+            "label": "Welcome Content",
+            "name": "welcome_content",
+            "aria-label": "",
+            "type": "wysiwyg",
+            "instructions": "Welcome section content for homepage. Falls back to Theme Settings if empty.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "tabs": "all",
+            "toolbar": "full",
+            "media_upload": 1,
+            "delay": 0
+        },
+        {
+            "key": "field_contact_section_title_homepage",
+            "label": "Contact Section Title",
+            "name": "contact_section_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Contact section title for homepage. Falls back to Theme Settings if empty.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "Breakfast, Lunch & Sweets",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_restaurant_name_homepage",
+            "label": "Restaurant Name",
+            "name": "restaurant_name",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Restaurant name for homepage. Falls back to Theme Settings if empty.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "Singel 404",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_restaurant_address_homepage",
+            "label": "Restaurant Address",
+            "name": "restaurant_address",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Restaurant address for homepage. Falls back to Theme Settings if empty.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "1016 AK Amsterdam",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_restaurant_phone_homepage",
+            "label": "Restaurant Phone",
+            "name": "restaurant_phone",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Restaurant phone for homepage. Falls back to Theme Settings if empty.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "+31(0)20 428 01 54",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_contact_information_homepage",
+            "label": "Contact Information (Repeater)",
+            "name": "contact_information",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "Add contact information lines. If used, this will override individual fields above. Falls back to Theme Settings if empty.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "collapsed": "",
+            "min": 0,
+            "max": 0,
+            "layout": "table",
+            "button_label": "Add Contact Line",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_contact_line_homepage",
+                    "label": "Contact Line",
+                    "name": "contact_line",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "maxlength": "",
+                    "parent_repeater": "field_contact_information_homepage"
+                }
+            ]
+        },
+        {
+            "key": "field_opening_times_title_homepage",
+            "label": "Opening Times Title",
+            "name": "opening_times_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Opening times section title for homepage. Falls back to Theme Settings if empty.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "Opening Times",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_opening_hours_homepage",
+            "label": "Opening Hours",
+            "name": "opening_hours",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Opening hours text for homepage. Falls back to Theme Settings if empty.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "Mon - Sun from 8.00 - 18.00",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_opening_note_homepage",
+            "label": "Opening Note",
+            "name": "opening_note",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Additional note about opening times for homepage. Falls back to Theme Settings if empty.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "Breakfast and lunch walk-ins only",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_opening_times_homepage",
+            "label": "Opening Times (Repeater)",
+            "name": "opening_times",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "Add opening times lines. If used, this will override individual fields above. Falls back to Theme Settings if empty.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "collapsed": "",
+            "min": 0,
+            "max": 0,
+            "layout": "table",
+            "button_label": "Add Time Line",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_time_line_homepage",
+                    "label": "Time Line",
+                    "name": "time_line",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "maxlength": "",
+                    "parent_repeater": "field_opening_times_homepage"
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "template-homepage.php"
+            }
+        ]
+    ],
+    "menu_order": 1,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "ACF fields specifically for the Custom Homepage template. These fields allow you to override Theme Settings for the homepage only.",
+    "show_in_rest": 0,
+    "modified": 1763119145
+}

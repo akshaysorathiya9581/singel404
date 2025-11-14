@@ -1,0 +1,554 @@
+{
+    "key": "group_theme_settings",
+    "title": "Theme Settings",
+    "fields": [
+        {
+            "key": "field_site_logo",
+            "label": "Site Logo",
+            "name": "site_logo",
+            "type": "image",
+            "instructions": "Upload the site logo. If not set, WordPress custom logo will be used.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all",
+            "min_width": "",
+            "min_height": "",
+            "min_size": "",
+            "max_width": "",
+            "max_height": "",
+            "max_size": "",
+            "mime_types": ""
+        },
+        {
+            "key": "field_footer_logo",
+            "label": "Footer Logo",
+            "name": "footer_logo",
+            "type": "image",
+            "instructions": "Upload the footer logo.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all",
+            "min_width": "",
+            "min_height": "",
+            "min_size": "",
+            "max_width": "",
+            "max_height": "",
+            "max_size": "",
+            "mime_types": ""
+        },
+        {
+            "key": "field_menu_button_text",
+            "label": "Menu Button Text",
+            "name": "menu_button_text",
+            "type": "text",
+            "instructions": "Text for the top menu button",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Menu",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_menu_button_url",
+            "label": "Menu Button URL",
+            "name": "menu_button_url",
+            "type": "url",
+            "instructions": "URL for the top menu button",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "#",
+            "placeholder": ""
+        },
+        {
+            "key": "field_footer_menu_button_text",
+            "label": "Footer Menu Button Text",
+            "name": "footer_menu_button_text",
+            "type": "text",
+            "instructions": "Text for the footer menu button",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Menu",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_footer_menu_button_url",
+            "label": "Footer Menu Button URL",
+            "name": "footer_menu_button_url",
+            "type": "url",
+            "instructions": "URL for the footer menu button",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "#",
+            "placeholder": ""
+        },
+        {
+            "key": "field_hero_banner_image",
+            "label": "Default Hero Banner Image",
+            "name": "hero_banner_image",
+            "type": "image",
+            "instructions": "Default hero banner image used as fallback for pages that don't have their own hero image.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "array",
+            "preview_size": "large",
+            "library": "all",
+            "min_width": "",
+            "min_height": "",
+            "min_size": "",
+            "max_width": "",
+            "max_height": "",
+            "max_size": "",
+            "mime_types": ""
+        },
+        {
+            "key": "field_welcome_title",
+            "label": "Default Welcome Title",
+            "name": "welcome_title",
+            "type": "text",
+            "instructions": "Default welcome section title",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Welcome to Singel 404",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_welcome_content",
+            "label": "Default Welcome Content",
+            "name": "welcome_content",
+            "type": "textarea",
+            "instructions": "Default welcome section content used as fallback",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "maxlength": "",
+            "rows": 5,
+            "new_lines": "wpautop"
+        },
+        {
+            "key": "field_contact_section_title",
+            "label": "Contact Section Title",
+            "name": "contact_section_title",
+            "type": "text",
+            "instructions": "Default title for contact section",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Breakfast, Lunch & Sweets",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_restaurant_name",
+            "label": "Restaurant Name",
+            "name": "restaurant_name",
+            "type": "text",
+            "instructions": "Restaurant name for contact section",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Singel 404",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_restaurant_address",
+            "label": "Restaurant Address",
+            "name": "restaurant_address",
+            "type": "text",
+            "instructions": "Restaurant address",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "1016 AK Amsterdam",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_restaurant_phone",
+            "label": "Restaurant Phone",
+            "name": "restaurant_phone",
+            "type": "text",
+            "instructions": "Restaurant phone number",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "+31(0)20 428 01 54",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_contact_information",
+            "label": "Contact Information (Repeater)",
+            "name": "contact_information",
+            "type": "repeater",
+            "instructions": "Add contact information lines. If used, this will override the individual fields above.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "collapsed": "",
+            "min": 0,
+            "max": 0,
+            "layout": "table",
+            "button_label": "Add Contact Line",
+            "sub_fields": [
+                {
+                    "key": "field_contact_line",
+                    "label": "Contact Line",
+                    "name": "contact_line",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "maxlength": ""
+                }
+            ]
+        },
+        {
+            "key": "field_opening_times_title",
+            "label": "Opening Times Title",
+            "name": "opening_times_title",
+            "type": "text",
+            "instructions": "Default title for opening times section",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Opening Times",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_opening_hours",
+            "label": "Opening Hours",
+            "name": "opening_hours",
+            "type": "text",
+            "instructions": "Default opening hours text",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Mon - Sun from 8.00 - 18.00",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_opening_note",
+            "label": "Opening Note",
+            "name": "opening_note",
+            "type": "text",
+            "instructions": "Additional note about opening times",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Breakfast and lunch walk-ins only",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_opening_times",
+            "label": "Opening Times (Repeater)",
+            "name": "opening_times",
+            "type": "repeater",
+            "instructions": "Add opening times lines. If used, this will override the individual fields above.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "collapsed": "",
+            "min": 0,
+            "max": 0,
+            "layout": "table",
+            "button_label": "Add Time Line",
+            "sub_fields": [
+                {
+                    "key": "field_time_line",
+                    "label": "Time Line",
+                    "name": "time_line",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "maxlength": ""
+                }
+            ]
+        },
+        {
+            "key": "field_language_switcher",
+            "label": "Language Switcher",
+            "name": "language_switcher",
+            "type": "repeater",
+            "instructions": "Add language options for the language switcher in the header.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "collapsed": "",
+            "min": 0,
+            "max": 0,
+            "layout": "table",
+            "button_label": "Add Language",
+            "sub_fields": [
+                {
+                    "key": "field_language_code",
+                    "label": "Language Code",
+                    "name": "language_code",
+                    "type": "text",
+                    "instructions": "Language code (e.g., EN, NL, FR)",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "placeholder": "EN",
+                    "prepend": "",
+                    "append": "",
+                    "maxlength": 5
+                },
+                {
+                    "key": "field_language_url",
+                    "label": "Language URL",
+                    "name": "language_url",
+                    "type": "url",
+                    "instructions": "URL for this language version",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "placeholder": "https://yoursite.com/en"
+                }
+            ]
+        },
+        {
+            "key": "field_social_media_links",
+            "label": "Social Media Links",
+            "name": "social_media_links",
+            "type": "repeater",
+            "instructions": "Add social media links for the footer.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "collapsed": "",
+            "min": 0,
+            "max": 0,
+            "layout": "block",
+            "button_label": "Add Social Media",
+            "sub_fields": [
+                {
+                    "key": "field_social_name",
+                    "label": "Social Media Name",
+                    "name": "social_name",
+                    "type": "text",
+                    "instructions": "Name of the social media platform (e.g., Facebook, Instagram, TikTok)",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "placeholder": "Facebook",
+                    "prepend": "",
+                    "append": "",
+                    "maxlength": ""
+                },
+                {
+                    "key": "field_social_url",
+                    "label": "Social Media URL",
+                    "name": "social_url",
+                    "type": "url",
+                    "instructions": "URL to the social media profile",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "placeholder": "https://facebook.com/yourpage"
+                },
+                {
+                    "key": "field_social_icon",
+                    "label": "Social Media Icon",
+                    "name": "social_icon",
+                    "type": "image",
+                    "instructions": "Upload custom icon. If not set, default icon will be used based on the social media name (Facebook, Instagram, TikTok).",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "array",
+                    "preview_size": "thumbnail",
+                    "library": "all",
+                    "min_width": "",
+                    "min_height": "",
+                    "min_size": "",
+                    "max_width": "",
+                    "max_height": "",
+                    "max_size": "",
+                    "mime_types": ""
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "theme-settings"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Global theme settings. These settings serve as defaults for all pages and can be overridden by page-specific ACF fields.",
+    "show_in_rest": 0,
+    "modified": 1733155200
+}

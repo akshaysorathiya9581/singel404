@@ -1,0 +1,24 @@
+@font-face {
+    font-family: 'Argent CF';
+    src: url('ArgentCF-Regular.eot');
+    src: url('ArgentCF-Regular.eot?#iefix') format('embedded-opentype'),
+        url('ArgentCF-Regular.woff2') format('woff2'),
+        url('ArgentCF-Regular.woff') format('woff'),
+        url('ArgentCF-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Letter Gothic Std';
+    src: url('LetterGothicStd.eot');
+    src: url('LetterGothicStd.eot?#iefix') format('embedded-opentype'),
+        url('LetterGothicStd.woff2') format('woff2'),
+        url('LetterGothicStd.woff') format('woff'),
+        url('LetterGothicStd.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+

@@ -1,0 +1,310 @@
+/*
+Theme Name: Singel 404
+Theme URI: https://example.com
+Author: Your Name
+Author URI: https://example.com
+Description: A custom WordPress theme for Singel 404 restaurant, built with ACF integration for dynamic content management.
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: singel404
+Tags: custom, restaurant, acf, responsive
+*/
+
+/* -----------------------------------------------------------
+   FONT IMPORTS
+   Note: Fonts are loaded via functions.php for better performance
+----------------------------------------------------------- */
+
+
+/* -----------------------------------------------------------
+   1. BASIC NORMALIZE — ONLY ESSENTIALS
+----------------------------------------------------------- */
+
+/* Smooth box-model everywhere */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Remove default body margin + base background + text color */
+body {
+  margin: 0;
+  background-color: #FDFBEF;
+  color: #000;
+}
+
+/* Make media behave */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* Inherit fonts inside form controls */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+/* Reset button defaults */
+button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+/* Reset anchor styling */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Reset paragraph margin */
+p {
+  margin: 0;
+}
+
+
+/* -----------------------------------------------------------
+   2. COMMON UTILITIES
+----------------------------------------------------------- */
+
+.clearfix {
+  clear: both;
+}
+
+.position-relative {
+  position: relative;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.text-primary {
+  color: #CC1819;
+}
+
+.pt-0 {
+  padding-top: 0 !important;
+}
+
+.mb-20 {
+  margin-bottom: 20px !important;
+}
+
+.mb-40 {
+  margin-bottom: 40px !important;
+}
+
+
+/* -----------------------------------------------------------
+   3. LAYOUT
+----------------------------------------------------------- */
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+
+/* -----------------------------------------------------------
+   4. TYPOGRAPHY
+----------------------------------------------------------- */
+
+.title {
+  font-size: 44px;
+  font-family: 'Argent CF';
+  letter-spacing: 4px;
+  margin: 0;
+}
+
+.text-content {
+  font-family: 'Letter Gothic Std';
+  font-size: 24px;
+  line-height: 1.25;
+  letter-spacing: 0;
+}
+
+
+/* -----------------------------------------------------------
+   5. BUTTONS
+----------------------------------------------------------- */
+
+.btn-singel {
+  font-size: 44px;
+  line-height: 44px;
+  font-family: 'Argent CF';
+  border-radius: 1px;
+  padding: 0 16px 5px;
+  letter-spacing: 2px;
+  display: inline-block;
+}
+
+.btn-singel-solid {
+  background-color: #CC1819;
+  border: 1px solid #CC1819;
+  color: #fff;
+}
+
+.btn-singel-outline {
+  background-color: transparent;
+  border: 1px solid #CC1819;
+  color: #CC1819;
+  border-radius: 3px;
+  margin-top: 10px;
+}
+
+
+/* -----------------------------------------------------------
+   6. SECTIONS & SPACING
+----------------------------------------------------------- */
+
+.section-padding {
+  padding: 50px 0;
+}
+
+
+/* -----------------------------------------------------------
+   7. HEADER AREA
+----------------------------------------------------------- */
+
+.top-header {
+  padding-top: 50px;
+}
+
+.top-header .logo > img {
+  max-width: 175px;
+}
+
+.top-header-language {
+  display: flex;
+  align-items: center;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  right: 0;
+  z-index: 111;
+}
+
+.top-header-language > a {
+  font-size: 32px;
+  font-family: 'Argent CF';
+  color: #CC1819;
+  padding: 0 5px;
+  border-right: 2px solid #CC1819;
+}
+
+.top-header-language > a:last-child {
+  border: none;
+}
+
+
+/* -----------------------------------------------------------
+   8. HERO / BANNER
+----------------------------------------------------------- */
+
+.hero-banner-thumb {
+  max-width: 1015px;
+}
+
+.welcome-area .text-content {
+  max-width: 1170px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+/* -----------------------------------------------------------
+   9. OTHER COMPONENTS
+----------------------------------------------------------- */
+
+.social-media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 74px;
+}
+
+
+/* -----------------------------------------------------------
+   10. MEDIA QUERIES — MOBILE (max-width: 767px)
+----------------------------------------------------------- */
+
+@media (max-width: 767px) {
+
+  /* Utility updates */
+  .mb-40 {
+    margin-bottom: 20px !important;
+  }
+
+  .mb-20 {
+    margin-bottom: 10px !important;
+  }
+
+  /* Container */
+  .container {
+    padding: 0 30px;
+  }
+
+  /* Typography */
+  .title {
+    font-size: 18px;
+    letter-spacing: 2px;
+  }
+
+  .text-content {
+    font-size: 12px;
+  }
+
+  /* Buttons */
+  .btn-singel {
+    font-size: 14px;
+    line-height: 14px;
+    padding: 0 7px 2px;
+    letter-spacing: 1px;
+  }
+
+  /* Sections */
+  .section-padding {
+    padding: 25px 0;
+  }
+
+  /* Header */
+  .top-header {
+    padding-top: 25px;
+  }
+
+  .top-header .logo > img {
+    max-width: 100px;
+  }
+
+  .top-header-language > a {
+    font-size: 12px;
+    border-width: 1px;
+  }
+
+  /* Social media */
+  .social-media {
+    gap: 30px;
+  }
+
+  .social-media a > img {
+    max-width: 16px;
+  }
+}
+
